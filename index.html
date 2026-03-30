@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Ресторан | Изысканная кухня</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/adapt.css">
+
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <i class="fas fa-utensils"></i> GOURMET
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">О ресторане</a></li>
+                <li><a href="#menu">Меню</a></li>
+                <li><a href="#delivery">Доставка</a></li>
+                <li><a href="#reviews">Отзывы</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+            <div class="burger" id="burger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Изысканный вкус & Атмосфера</h1>
+                <p class="hero-sub">Авторская кухня, вдохновленная лучшими традициями. Забронируйте столик или закажите доставку.</p>
+                <a href="#menu" class="btn">Смотреть меню <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- О ресторане -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">О ресторане</h2>
+            <div class="about-grid">
+                <div class="about-text fade-up">
+                    <p><strong>Gourmet</strong> — это место, где классические рецепты встречаются с современной гастрономией. Наша команда шеф-поваров использует только свежайшие продукты от местных фермеров, чтобы каждое блюдо дарило неповторимые эмоции.</p>
+                    <p>Уютный интерьер, живая музыка по вечерам и авторские десерты сделают ваш вечер особенным. Мы создали пространство для романтических ужинов, деловых встреч и семейных торжеств.</p>
+                    <p>Приходите, чтобы насладиться гастрономическим искусством в сердце города.</p>
+                </div>
+                <div class="about-img fade-up">
+                    <img src="images/interier.png" alt="Интерьер ресторана">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Меню -->
+    <section id="menu" style="background-color: #fef7f0;">
+        <div class="container">
+            <h2 class="section-title">Наше меню</h2>
+            <div class="menu-grid">
+                <div class="menu-card fade-up">
+                    <div class="menu-img"><img src="images/steik.png" alt="Стейк"></div>
+                    <div class="menu-info"><h3>Стейк из мраморной говядины</h3><p>Томленая говядина с розмарином, соус демиглас, овощи гриль.</p><div class="price">2450 ₽</div></div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-img"><img src="images/pasta.png" alt="Паста"></div>
+                    <div class="menu-info"><h3>Паста с морепродуктами</h3><p>Домашняя паста, креветки, мидии, томатный соус с базиликом.</p><div class="price">1650 ₽</div></div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-img"><img src="images/tsesar.png" alt="Салат"></div>
+                    <div class="menu-info"><h3>Цезарь с креветками</h3><p>Римский салат, пармезан, соус цезарь, тигровые креветки.</p><div class="price">1250 ₽</div></div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-img"><img src="images/tirramisu.png" alt="Десерт"></div>
+                    <div class="menu-info"><h3>Тирамису</h3><p>Классический итальянский десерт с маскарпоне и кофе.</p><div class="price">550 ₽</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Доставка -->
+    <section id="delivery">
+        <div class="container">
+            <div class="delivery-wrap fade-up">
+                <div class="delivery-text">
+                    <h3><i class="fas fa-motorcycle"></i> Быстрая доставка</h3>
+                    <p>Мы доставим ваш заказ горячим и вовремя. Работаем ежедневно с 11:00 до 23:00. Минимальная сумма заказа — 1200 ₽, бесплатная доставка от 2500 ₽.</p>
+                    <div class="delivery-features">
+                        <div class="feature"><i class="fas fa-clock"></i><span>30-45 минут</span></div>
+                        <div class="feature"><i class="fas fa-thermometer-half"></i><span>Соблюдаем температуру</span></div>
+                        <div class="feature"><i class="fas fa-hand-holding-heart"></i><span>Бесконтактно</span></div>
+                    </div>
+                    <a href="#contacts" class="btn" style="background:#a55d2a;">Заказать сейчас</a>
+                </div>
+                <div class="delivery-img">
+                    <img src="images/dostavka.png" alt="Доставка еды">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews" style="background: #fff5ed;">
+        <div class="container">
+            <h2 class="section-title">Отзывы гостей</h2>
+            <div class="reviews-slider">
+                <div class="review-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="review-text">"Потрясающая атмосфера и кухня! Стейк просто тает во рту, обслуживание на высоте. Обязательно вернемся!"</p>
+                    <div class="reviewer">— Анна К.</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                    <p class="review-text">"Очень вкусная паста с морепродуктами, доставка быстрая. Все горячее и ароматное. Рекомендую!"</p>
+                    <div class="reviewer">— Дмитрий В.</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="review-text">"Лучший ресторан в городе! Интерьер, музыка, десерты — все безупречно. Спасибо команде Gourmet."</p>
+                    <div class="reviewer">— Елена М.</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="review-text">"Заказывали доставку на день рождения. Все было упаковано красиво, вкус — выше всяких похвал!"</p>
+                    <div class="reviewer">— Игорь С.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contacts-grid">
+                <div class="contact-info fade-up">
+                    <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>г. Москва, ул. Тверская, 15</span></div>
+                    <div class="contact-item"><i class="fas fa-phone-alt"></i><span>+7 (495) 123-45-67</span></div>
+                    <div class="contact-item"><i class="fas fa-envelope"></i><span>info@gourmet.ru</span></div>
+                    <div class="contact-item"><i class="fas fa-clock"></i><span>Ежедневно: 11:00 – 23:00</span></div>
+                    <div><a href="tel:+74951234567" class="btn">Позвонить</a></div>
+                </div>
+                <div class="map fade-up">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2244.476488104096!2d37.60878031592715!3d55.76041778055736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46b54a5b2e1f4b63%3A0xbe7e2d6f8b0c2f0d!2z0KLQstC10YDRgdC60LDRjw!5e0!3m2!1sru!2sru!4v1650000000000!5m2!1sru!2sru" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-logo"><span>GOURMET</span> | Ресторан</div>
+        <div class="socials">
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-vk"></i></a>
+        </div>
+        <div class="author">
+            © 2026 Все права защищены. Разработка — <strong>Компания WEBCODE</strong>
+        </div>
+    </div>
+</footer>
+<script type="text/javascript" src="index.js"></script>
+</body>
+</html>
